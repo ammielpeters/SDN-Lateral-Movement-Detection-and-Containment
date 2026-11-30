@@ -1,0 +1,2 @@
+host,active_windows,median_unique_destinations,mean_unique_destinations,maximum_unique_destinations,high_fanout_threshold,high_fanout_windows,mean_flows_per_burst,mean_destinations_per_burst,observed_interval_units,interpretation
+C5782,107,2.0,9.644859813084112,83,50,11,397.1818181818182,78.81818181818181,3600,Recurring high-fan-out candidate; not confirmed malicious

@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.log
+*.gz
+*.bz2
+*.zip
+data/raw/
+data/*.txt
+data/*.csv
+!results/tables/*.csv
+data/

@@ -1,0 +1,4 @@
+Method,TP,FP,FN,Precision,Recall,F1_Score
+Baseline 1: High-Degree Thresholding (Degree >= 30),0,47,1,0.0,0.0,0.0
+Proposed: Multi-Source Graph + Auth Correlation (Score >= 35),1,2,0,0.333,1.0,0.5
+Proposed + Infra Filter (Score >= 35 & Auth < 1000),1,0,0,1.0,1.0,1.0
